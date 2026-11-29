@@ -3,7 +3,7 @@ ticker: "ZVTG"
 company: "ZAVAROVALNICA TRIGLAV, d.d., Ljubljana"
 market: "LJSE"
 currency: "EUR"
-last_updated: "2026-11-28"
+last_updated: "2026-11-29"
 evaluations_count: 1
 tags:
   - investing
@@ -13,7 +13,7 @@ tags:
 
 # ZVTG — ZAVAROVALNICA TRIGLAV, d.d., Ljubljana (Evaluation History & 15-Year Compounder Hub)
 
-> **Navigation:** [[_Trajectory-Dashboard|Portfolio Dashboard]] · **Evaluated Quarters Logged:** `1` · **Last Updated:** `2026-11-28`
+> **Navigation:** [[_Trajectory-Dashboard|Portfolio Dashboard]] · **Evaluated Quarters Logged:** `1` · **Last Updated:** `2026-11-29`
 
 <!-- USER-THESIS-START -->
 ## My 15-Year Thesis & Kill-Switches
@@ -33,7 +33,7 @@ tags:
 
 | Period | Report Note | Eval Date | Price | Rev YoY | EBIT YoY | Op Margin | TTM FCF | Trajectory | Valuation | Confidence |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `2026Q1-Q3` *(Prelim)* | [[ZVTG-2026Q1-Q3]] | `2026-11-28` | EUR 68.20 | N/A | N/A | N/A | N/A (Fin.) | **INSUFFICIENT DATA** | **FINANCIALS (EVALUATE P/B & ROE)** | `25%` |
+| `2026Q1-Q3` *(Prelim)* | [[ZVTG-2026Q1-Q3]] | `2026-11-29` | EUR 68.20 | N/A | N/A | N/A | N/A (Fin.) | **INSUFFICIENT DATA** | **FINANCIALS (EVALUATE P/B & ROE)** | `25%` |
 
 ## Latest 5-Quarter Financial Progression (Raw Trend)
 
@@ -55,16 +55,15 @@ tags:
 
 ## Management Guidance, Thesis & Prior-Period Shifts Log
 
-### 2026Q1-Q3 (`2026-11-28`) — [[ZVTG-2026Q1-Q3]]
+### 2026Q1-Q3 (`2026-11-29`) — [[ZVTG-2026Q1-Q3]]
 - **Management Guidance & Drivers:**
   - Triglav reaffirms its 2026 full-year earnings before tax guidance of between EUR 170 million and EUR 190 million.
-  - For 2027, the company targets earnings before tax of EUR 200 to 220 million and total business volume around EUR 2.4 billion.
-  - Management targets a long-term compounder dividend payout of approximately EUR 400 million cumulatively over the 2025-2030 strategy period.
+  - For 2027, the group targets earnings before tax of EUR 200 to 220 million and net earnings of EUR 155 to 175 million.
+  - Management targets total business volume of approximately EUR 2.4 billion and a combined ratio below 95% for 2027.
 - **Guidance vs. Delivery Check (Prior SEOnet Interim / Annual Report (2026-08-21)):**
-  - Management successfully reaffirmed its full-year 2026 earnings before tax guidance range of EUR 170 to 190 million after nine months.
-  - Total business volume continued its steady expansion reaching EUR 1,803.2 million and tracking toward the full-year target.
+  - Management successfully reaffirmed its full-year 2026 earnings before tax guidance of EUR 170 to 190 million after reporting stable nine-month results.
+  - Total business volume growth normalized to 2% year-on-year following the rapid 13% expansion recorded at the half-year mark.
 - **Post-Earnings Thesis:**
-  - Triglav maintains a clear strategic roadmap toward 2030 targeting over EUR 2.5 billion in volume and EUR 10 billion in AUM.
-  - Underlying insurance profitability remains well-anchored with disciplined underwriting keeping combined ratios below 95 percent.
-  - Asset management expansion provides a growing, high-margin fee stream that diversifies earnings away from underwriting risks.
-  - Strong solvency buffers and sustainable dividend policies reinforce the investment thesis for long-term compounding value.
+  - Triglav continues to execute on its profitable growth strategy targeting earnings before tax of EUR 200 to 220 million for 2027.
+  - Geographic diversification beyond Slovenia provides structural resilience against single-market economic slowdowns.
+  - Asset management fee growth and disciplined underwriting keep the group on track toward its long-term 2030 strategic ambitions.
