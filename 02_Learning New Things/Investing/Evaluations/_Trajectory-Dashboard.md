@@ -1,6 +1,6 @@
 ---
 title: "Portfolio Trajectory & 15-Year Compounder Dashboard"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 companies_tracked: 9
 tags:
   - investing
@@ -10,7 +10,7 @@ tags:
 
 # Portfolio Trajectory & 15-Year Compounder Dashboard
 
-> **Last Updated:** `2026-11-29` · **Companies Tracked:** `9`  
+> **Last Updated:** `2026-11-30` · **Companies Tracked:** `9`  
 > Auto-generated from `state/history/`. Click any period link to open the full evaluation or `History` to view/edit your preserved 15-year thesis.
 
 ## 1. Latest Earnings & Valuation Snapshot
