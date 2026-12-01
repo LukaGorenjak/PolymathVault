@@ -3,7 +3,7 @@ ticker: "ZVTG"
 company: "ZAVAROVALNICA TRIGLAV, d.d., Ljubljana"
 market: "LJSE"
 currency: "EUR"
-last_updated: "2026-11-30"
+last_updated: "2026-12-01"
 evaluations_count: 1
 tags:
   - investing
@@ -13,7 +13,7 @@ tags:
 
 # ZVTG — ZAVAROVALNICA TRIGLAV, d.d., Ljubljana (Evaluation History & 15-Year Compounder Hub)
 
-> **Navigation:** [[_Trajectory-Dashboard|Portfolio Dashboard]] · **Evaluated Quarters Logged:** `1` · **Last Updated:** `2026-11-30`
+> **Navigation:** [[_Trajectory-Dashboard|Portfolio Dashboard]] · **Evaluated Quarters Logged:** `1` · **Last Updated:** `2026-12-01`
 
 <!-- USER-THESIS-START -->
 ## My 15-Year Thesis & Kill-Switches
@@ -27,13 +27,13 @@ tags:
 
 | Archetype | Avg ROE / Spread vs. Ke | Cash Conversion / BVPS | Solvency | Div Payout | Shareholder Yield |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Financial / Insurance Franchise** | **6.76% / -2.74%** | BVPS CAGR: +6.29% | **FINANCIALS (Monitor Regulatory Solvency & Capital Adequacy)** | 46.70% | 4.11% |
+| **Stage 1 Only** | **6.76% / -2.74%** | BVPS CAGR: +6.29% | **FINANCIALS (Monitor Regulatory Solvency & Capital Adequacy)** | 46.70% | 4.14% |
 
 ## Evaluated Quarters Timeline
 
 | Period | Report Note | Eval Date | Price | Rev YoY | EBIT YoY | Op Margin | TTM FCF | Trajectory | Valuation | Confidence |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `2026Q1-Q3` *(Prelim)* | [[ZVTG-2026Q1-Q3]] | `2026-11-30` | EUR 68.20 | N/A | N/A | N/A | N/A (Fin.) | **INSUFFICIENT DATA** | **FINANCIALS (EVALUATE P/B & ROE)** | `25%` |
+| `2026Q1-Q3` *(Prelim)* | [[ZVTG-2026Q1-Q3]] | `2026-12-01` | EUR 67.60 | N/A | N/A | N/A | N/A (Fin.) | **INSUFFICIENT DATA** | **FINANCIALS (EVALUATE P/B & ROE)** | `25%` |
 
 ## Latest 5-Quarter Financial Progression (Raw Trend)
 
@@ -55,17 +55,4 @@ tags:
 
 ## Management Guidance, Thesis & Prior-Period Shifts Log
 
-### 2026Q1-Q3 (`2026-11-30`) — [[ZVTG-2026Q1-Q3]]
-- **Management Guidance & Drivers:**
-  - Triglav Group reaffirms its full-year 2026 earnings before tax guidance of between EUR 170 million and EUR 190 million.
-  - Management targets 2027 earnings before tax of EUR 200 to EUR 220 million and net earnings of EUR 155 to 175 million.
-  - The 2027 strategic plan anticipates total business volume of approximately EUR 2.4 billion and a combined ratio below 95%.
-  - The 2025-2030 strategic ambition targets approximately EUR 400 million in cumulative dividend payments while maintaining capital adequacy.
-- **Guidance vs. Delivery Check (Prior SEOnet Interim / Annual Report (2026-08-21)):**
-  - Management successfully reaffirmed its full-year 2026 earnings before tax target range of EUR 170 to 190 million after nine months.
-  - Total business volume growth normalized to 2% year-on-year in 9M 2026 compared to the elevated 13% growth rate reported at half-year.
-- **Post-Earnings Thesis:**
-  - Triglav is well-positioned to achieve its reaffirmed 2026 earnings before tax target of EUR 170 to 190 million.
-  - The 2027 strategic plan provides clear visibility into further earnings growth toward EUR 200 to 220 million.
-  - Geographical and product diversification successfully insulates core profitability against localized domestic shocks.
-  - The attractive dividend policy offering approximately EUR 400 million cumulative payouts through 2030 secures investor appeal.
+_No Stage 2 filing commentary logged yet for this ticker._
