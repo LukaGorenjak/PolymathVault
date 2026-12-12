@@ -3,3 +3,4 @@ Allows AI to use plugins and access additional tools and information, so it is m
 
 ![[Pasted image 20261212142908.png]]
 
+A client (Cursor), uses and LLM but for for example image generation that LLM alo
