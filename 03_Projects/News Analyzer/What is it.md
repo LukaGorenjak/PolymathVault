@@ -1,1 +1,1 @@
-Its a research paper on 
+Its a research paper on a comparison of how Slovenian
