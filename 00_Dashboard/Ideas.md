@@ -1,1 +1,1 @@
-- Create a hardware information display instead of using task manager with the arduino
+- Create a hardware information display instead of using task manager with the arduino uno
