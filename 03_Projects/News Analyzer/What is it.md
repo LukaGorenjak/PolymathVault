@@ -1,1 +1,1 @@
-Its a research paper on a comparison of how Slovenian media cover the same event, currently using local Ollama models Gam
+Its a research paper on a comparison of how Slovenian media cover the same event, currently using local Ollama models GaMS and Gemma 3
