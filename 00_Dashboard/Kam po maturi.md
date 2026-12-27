@@ -1,2 +1,2 @@
 - FRI VS
-- FE VS (aplikativne vede)
+- FE VS (aplikativna elektrotehnika)
