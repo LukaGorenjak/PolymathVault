@@ -1,0 +1,2 @@
+- FRI VS
+- FE VS (aplikativne vede)
