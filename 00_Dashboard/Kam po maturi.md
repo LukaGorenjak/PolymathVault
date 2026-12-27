@@ -1,3 +1,3 @@
 - FRI VS
 - FE VS (aplikativna elektrotehnika)
-- 
+- FERI Mehatronika / Elektrotehnika
